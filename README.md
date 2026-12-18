@@ -88,6 +88,6 @@ Programming since the age of **13**. Welcome to my GitHub profile!
 - 🚀 Build useful projects and improve my GitHub portfolio.
 - 📱 Master Flutter & Firebase.
 - 🤖 Learn Artificial Intelligence.
-- ✒️ Futur BIG-data & IA.
+- ✒️ Futur BIG-data & Neuro-AI.
 
 <!-- Thanks for visiting my profile! -->.
